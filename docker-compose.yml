@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  java-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: java-dev
+    working_dir: /app
+    volumes:
+      - ./java-learning-practices:/app        # Monta tu carpeta local dentro del contenedor
+      - ~/.zshrc:/root/.zshrc  # Usa tu configuración Zsh local (opcional)
+    tty: true              # Mantiene la terminal abierta

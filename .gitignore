@@ -1,0 +1,13 @@
+### IDE Files ###
+.idea/
+.vscode/
+
+### Compiler Files ###
+java-learning-practices/
+  !**.idea**/
+    out/
+      !**/src/main/**/out/
+      !**/src/test/**/out/
+    src/
+      *.class
+    java-learning-practices.iml
